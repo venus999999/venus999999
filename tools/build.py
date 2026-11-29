@@ -1,19 +1,28 @@
 """Build every SVG the README shows, in a dark and a light version.
 
-    assets/card_{theme}.svg        neofetch-style card with the ASCII avatar
-    assets/link_{name}_{theme}.svg the three buttons under the card
-    assets/pacman_{theme}.svg      contribution graph eaten by Pac-Man
+    assets/card_{theme}.<hash>.svg        neofetch-style card with the ASCII avatar
+    assets/link_{name}_{theme}.<hash>.svg the three buttons under the card
+    assets/pacman_{theme}.<hash>.svg      contribution graph eaten by Pac-Man
+
+Each file name carries a hash of its content and README.md is rewritten to
+point at it. raw.githubusercontent.com keeps serving an old copy of a file
+for a while after a push (and ignores ?v= tricks), so a changed image has to
+get a new name to show up at once.
 
 Reads cache/data.json (tools/fetch_data.py) and assets/avatar_ascii.json
 (tools/make_ascii.py). Standard library only, so the Action needs no installs.
 """
 
 import datetime as dt
+import hashlib
 import json
+import re
 from xml.sax.saxutils import escape
 
-from profile import (ASCII, ASSETS, CLAUDE_CORAL, DATA, LINKS, LOGIN, STATS,
-                     SYSTEM, THEMES)
+from profile import (ASCII, ASSETS, CLAUDE_CORAL, DATA, LINKS, LOGIN, ROOT,
+                     STATS, SYSTEM, THEMES)
+
+README = ROOT / "README.md"
 
 FONT = "Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace"
 WIDTH = 1018  # card, buttons and board share it, so they stack as one block
@@ -439,18 +448,29 @@ def build_pacman(theme, data):
     return svg(WIDTH, round(height), "\n".join(out))
 
 
+def publish(name, body, readme):
+    """Write assets/<name>.<hash>.svg, drop older copies, point the README at it."""
+    file = f"{name}.{hashlib.sha1(body.encode()).hexdigest()[:8]}.svg"
+    for old in [ASSETS / f"{name}.svg", *ASSETS.glob(f"{name}.*.svg")]:
+        if old.name != file:
+            old.unlink(missing_ok=True)
+    (ASSETS / file).write_text(body, encoding="utf-8")
+    return re.sub(rf"assets/{name}(\.[0-9a-f]{{8}})?\.svg", f"assets/{file}", readme)
+
+
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     art = json.loads(ASCII.read_text(encoding="utf-8"))
     ASSETS.mkdir(exist_ok=True)
+    readme = README.read_text(encoding="utf-8")
     for theme in THEMES:
-        (ASSETS / f"card_{theme}.svg").write_text(build_card(theme, data, art), encoding="utf-8")
-        (ASSETS / f"pacman_{theme}.svg").write_text(build_pacman(theme, data), encoding="utf-8")
+        readme = publish(f"card_{theme}", build_card(theme, data, art), readme)
+        readme = publish(f"pacman_{theme}", build_pacman(theme, data), readme)
         for i, (label, _url, icon) in enumerate(LINKS):
             accent = THEMES[theme]["key"] if i % 2 == 0 else THEMES[theme]["value"]
-            name = label.lower()
-            (ASSETS / f"link_{name}_{theme}.svg").write_text(
-                build_button(theme, label, icon, accent), encoding="utf-8")
+            readme = publish(f"link_{label.lower()}_{theme}",
+                             build_button(theme, label, icon, accent), readme)
+    README.write_text(readme, encoding="utf-8", newline="\n")
     print(f"built {len(THEMES)} themes, updated {data['updated']}")
 
 
