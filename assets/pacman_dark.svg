@@ -315,7 +315,7 @@
 <rect x="772" y="146" width="14" height="14" rx="3" fill="#282d34"/>
 <rect x="772" y="164" width="14" height="14" rx="3" fill="#4f555d"><animate attributeName="fill" values="#4f555d;#282d34" keyTimes="0;0.69532" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></rect>
 <rect x="772" y="182" width="14" height="14" rx="3" fill="#4f555d"><animate attributeName="fill" values="#4f555d;#282d34" keyTimes="0;0.6976" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></rect>
-<rect x="790" y="74" width="14" height="14" rx="3" fill="#4f555d"><animate attributeName="fill" values="#4f555d;#282d34" keyTimes="0;0.71358" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></rect>
+<rect x="790" y="74" width="14" height="14" rx="3" fill="#282d34"/>
 <rect x="790" y="92" width="14" height="14" rx="3" fill="#282d34"/>
 <rect x="790" y="110" width="14" height="14" rx="3" fill="#282d34"/>
 <rect x="790" y="128" width="14" height="14" rx="3" fill="#282d34"/>
@@ -394,7 +394,7 @@
 <rect x="970" y="182" width="14" height="14" rx="3" fill="#282d34"/>
 <rect x="988" y="74" width="14" height="14" rx="3" fill="#4f555d"><animate attributeName="fill" values="#4f555d;#282d34" keyTimes="0;0.87563" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></rect>
 </g>
-<text x="52" y="34" font-size="15" fill="#c9d1d9"><tspan fill="#ff4b3e" font-weight="bold">858</tspan> contributions sur les 12 derniers mois</text>
+<text x="52" y="34" font-size="15" fill="#c9d1d9"><tspan fill="#ff4b3e" font-weight="bold">856</tspan> contributions sur les 12 derniers mois</text>
 <g font-size="15" text-anchor="end" fill="#ff4b3e" font-weight="bold">
 <text x="1002" y="34" opacity="1">SCORE 000000<animate attributeName="opacity" values="1;0" keyTimes="0;0.06311" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
 <text x="1002" y="34" opacity="0">SCORE 000009<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.06311;0.07452" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
@@ -479,30 +479,29 @@
 <text x="1002" y="34" opacity="0">SCORE 000604<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.67706;0.68847" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
 <text x="1002" y="34" opacity="0">SCORE 000605<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.68847;0.69532" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
 <text x="1002" y="34" opacity="0">SCORE 000606<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.69532;0.6976" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000607<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6976;0.71358" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000610<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.71358;0.74782" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000612<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.74782;0.75694" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000618<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.75694;0.76151" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000624<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.76151;0.76379" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000625<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.76379;0.76607" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000637<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.76607;0.7752" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000639<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7752;0.78433" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000640<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.78433;0.78662" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000729<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.78662;0.7889" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000741<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7889;0.79118" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000757<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.79118;0.79346" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000762<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.79346;0.79803" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000776<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.79803;0.80031" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000791<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.80031;0.80259" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000815<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.80259;0.80487" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000819<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.80487;0.81857" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000838<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.81857;0.86193" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000840<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.86193;0.8665" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000845<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8665;0.86878" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000847<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.86878;0.87106" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000851<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.87106;0.87335" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000856<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.87335;0.87563" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
-<text x="1002" y="34" opacity="0">SCORE 000858<animate attributeName="opacity" values="0;1" keyTimes="0;0.87563" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000607<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6976;0.74782" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000609<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.74782;0.75694" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000615<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.75694;0.76151" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000621<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.76151;0.76379" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000622<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.76379;0.76607" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000634<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.76607;0.7752" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000636<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7752;0.78433" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000637<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.78433;0.78662" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000726<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.78662;0.7889" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000738<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.7889;0.79118" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000754<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.79118;0.79346" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000759<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.79346;0.79803" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000773<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.79803;0.80031" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000788<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.80031;0.80259" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000812<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.80259;0.80487" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000816<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.80487;0.81857" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000835<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.81857;0.86193" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000837<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.86193;0.8665" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000842<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.8665;0.86878" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000844<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.86878;0.87106" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000848<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.87106;0.87335" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000853<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.87335;0.87563" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
+<text x="1002" y="34" opacity="0">SCORE 000856<animate attributeName="opacity" values="0;1" keyTimes="0;0.87563" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
 </g>
 <text x="527" y="143" font-size="26" font-weight="bold" text-anchor="middle" letter-spacing="6" fill="#ff4b3e" opacity="0">GAME OVER<animate attributeName="opacity" values="0;1" keyTimes="0;0.92501" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
 <g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.05706;0.90805" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/><animateMotion path="M59,81L59,189L77,189L77,81L95,81L95,189L113,189L113,81L131,81L131,189L149,189L149,81L167,81L167,189L185,189L185,81L203,81L203,189L221,189L221,81L239,81L239,189L257,189L257,81L275,81L275,189L293,189L293,81L311,81L311,189L329,189L329,81L347,81L347,189L365,189L365,81L383,81L383,189L401,189L401,81L419,81L419,189L437,189L437,81L455,81L455,189L473,189L473,81L491,81L491,189L509,189L509,81L527,81L527,189L545,189L545,81L563,81L563,189L581,189L581,81L599,81L599,189L617,189L617,81L635,81L635,189L653,189L653,81L671,81L671,189L689,189L689,81L707,81L707,189L725,189L725,81L743,81L743,189L761,189L761,81L779,81L779,189L797,189L797,81L815,81L815,189L833,189L833,81L851,81L851,189L869,189L869,81L887,81L887,189L905,189L905,81L923,81L923,189L941,189L941,81L959,81L959,189L977,189L977,81L995,81L995,189" keyPoints="0;0;1;1" keyTimes="0;0.05706;0.90153;1" calcMode="linear" dur="30.67s" repeatCount="indefinite"/><path class="px" fill="#d97757" d="M-8 -8h16v2h-16zM-8 -6h16v2h-16zM-8 -4h16v2h-16zM-8 -2h16v2h-16zM-8 0h16v2h-16z"/><g><path class="px" fill="#1b1f24" d="M-4 -6h2v2h-2zM2 -6h2v2h-2zM-4 -4h2v2h-2zM2 -4h2v2h-2z"/><animate attributeName="opacity" values="1;0;1" keyTimes="0;0.9;0.96" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/></g><g opacity="0"><path class="px" fill="#1b1f24" d="M-4 -4h2v2h-2zM2 -4h2v2h-2z"/><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.9;0.96" dur="2.4s" calcMode="discrete" repeatCount="indefinite"/></g><path class="px" fill="#d97757" d="M-12 -2h4v2h-4zM8 -2h4v2h-4z"/><g><path class="px" fill="#d97757" d="M-8 2h2v2h-2zM-4 2h2v2h-2zM2 2h2v2h-2zM6 2h2v2h-2zM-8 4h2v2h-2zM-4 4h2v2h-2zM2 4h2v2h-2zM6 4h2v2h-2z"/><animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="0.34s" calcMode="discrete" repeatCount="indefinite"/></g><g opacity="0"><path class="px" fill="#d97757" d="M-8 2h2v2h-2zM-4 2h2v2h-2zM2 2h2v2h-2zM6 2h2v2h-2zM-8 4h2v2h-2zM2 4h2v2h-2z"/><animate attributeName="opacity" values="0;1" keyTimes="0;0.5" dur="0.34s" calcMode="discrete" repeatCount="indefinite"/></g></g>

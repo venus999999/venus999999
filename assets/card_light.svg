@@ -1,99 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1018" height="522" viewBox="0 0 1018 522" font-family="Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="1018" height="582" viewBox="0 0 1018 582" font-family="Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace">
 <style>text,tspan{white-space:pre}.px{shape-rendering:crispEdges}</style>
-<rect width="1018" height="522" rx="15" fill="#f6f8fa"/>
+<rect width="1018" height="582" rx="15" fill="#f6f8fa"/>
 <g fill="#cf222e" font-size="4.83" xml:space="preserve">
-<text x="287.30" y="109.87" textLength="40.58" lengthAdjust="spacingAndGlyphs"># % SS%?+?S?%</text>
-<text x="215.52" y="113.83" textLength="137.33" lengthAdjust="spacingAndGlyphs">## SS+#S ?@S?**%+*++?*+*++++++*++++**+++;+%;</text>
-<text x="109.39" y="117.79" textLength="255.94" lengthAdjust="spacingAndGlyphs">?S%+%S+*S+??#?+*??SS?+?%++++*+*+??++++++*+++++*++++++**+***?*??????*?***++++;;;+##</text>
-<text x="87.55" y="121.75" textLength="280.91" lengthAdjust="spacingAndGlyphs">%+**+++++*++**++++++++*+++*+++++++*++++++++************?**?*??*?????%?*??**++;;;;;;;;;:::?</text>
-<text x="84.42" y="125.71" textLength="287.15" lengthAdjust="spacingAndGlyphs">S;+++***?*+***?*****+*+*+*******+**?**************??*+*??*????????????**+;;++++;+*+++;;;;;:;</text>
-<text x="81.30" y="129.68" textLength="293.39" lengthAdjust="spacingAndGlyphs">;;++?******??********+***+++*****++****+********??**?**???????????%%?**+;;;+++++++++++++++;;:?</text>
-<text x="78.18" y="133.64" textLength="299.64" lengthAdjust="spacingAndGlyphs">?+*?*%?**+?*******?*+****++++****************+**?*+**????????????%%?+++++++;++++++++++*+++;;;;;?</text>
-<text x="78.18" y="137.60" textLength="299.64" lengthAdjust="spacingAndGlyphs">%S##SSSS%%%%%***+*+++***+***++*****+*+**************??**???**?%??*+;++++;++++++++++;+++++++;;::#</text>
-<text x="78.18" y="141.56" textLength="299.64" lengthAdjust="spacingAndGlyphs">%?#####SSS##S%%%??**+;;+++++++*+++**?*++**+******?*?**???????%?++;;++**+;++++++++++;+*+++++;;;:+</text>
-<text x="78.18" y="145.52" textLength="299.64" lengthAdjust="spacingAndGlyphs">%%####SSSSSS%%S%%%%?***+*++;*++++*++*+***++******?*?**???%%??**++;**+++**++*+********++++++++;:?</text>
-<text x="78.18" y="149.48" textLength="296.52" lengthAdjust="spacingAndGlyphs">SSS######SSSS%%%%%%?*?%???**+++++*++++++***+**+++???*?%???**;;++*********+****?%%SSS???*?*++;::</text>
-<text x="78.18" y="153.44" textLength="299.64" lengthAdjust="spacingAndGlyphs">??S#####S#SSS%S%?%%%???*??%????*++;;+++++*+*+++***??%???*+;+*+*********+**?%?+;;;;+**S@@SS%?;::*</text>
-<text x="78.18" y="157.41" textLength="299.64" lengthAdjust="spacingAndGlyphs">S%S####SSSSSSSSS?%%%%%%%??%??*%?+?**+++;;++++++**?%*?*;+*++*?******++**??+.           @@@#%?+:;?</text>
-<text x="78.18" y="161.37" textLength="296.52" lengthAdjust="spacingAndGlyphs">#?S#############SS%%%?%%%?%?%*??*?*+?*+++++;;;+++*?;++;***+?***+?+**?%*:               @S***;::</text>
-<text x="81.30" y="165.33" textLength="293.39" lengthAdjust="spacingAndGlyphs">??S##@@@@:,;+*%?S##SSSS%?%%**????*?**?**?+++++;+;;+***%?****?+*++*++.                 ##**+;:+</text>
-<text x="81.30" y="169.29" textLength="296.52" lengthAdjust="spacingAndGlyphs">?%S#@@@@:.::,,... :;+SS#SS%*+??*???*???????????******???**++*+*%S@                    :#?*+;::S</text>
-<text x="81.30" y="173.25" textLength="296.52" lengthAdjust="spacingAndGlyphs">%?##@@@@::;;;;;;;;::,  :;+S#%?**++*%?????%?**%?*?**??*+**+*+*S@@@@@                   ;#**+;::*</text>
-<text x="81.30" y="177.21" textLength="296.52" lengthAdjust="spacingAndGlyphs">??S#@@#@+,;+;;;;;++;;;;:, #@@@@@%***?**??%?????%?????;****#@@@S #@@S                  +%+*++;:?</text>
-<text x="78.18" y="181.18" textLength="299.64" lengthAdjust="spacingAndGlyphs">S*?###@@@+,;;;;;;;++;++++;,@SS@@@@@@S;SS%?*???*%%???*??%%@@@@@@@##@@@                  @%?*++;:;</text>
-<text x="78.18" y="185.14" textLength="299.64" lengthAdjust="spacingAndGlyphs">#?%###@@@%.;;;;;;;;;:::::: #S;%@@@@@# #@@??%??%?**?*%%S@:+@@@@@@@#@@*                 *#*?*++;:?</text>
-<text x="78.18" y="189.10" textLength="302.76" lengthAdjust="spacingAndGlyphs">#*S##@@@@@;.;;;;::::::,,,,  @+:;S@@@@@@@; @@@@@#S@@@@@ %%::;S@#SS@@@                 ,S?***++;::*</text>
-<text x="78.18" y="193.06" textLength="302.76" lengthAdjust="spacingAndGlyphs">#?S####@@@@, ::;:::::,.,..  .@S+::;+S@@:,@@@@@@@@##S%%? +#*;;;*#@@S                 ,#%??*++;;;:*</text>
-<text x="78.18" y="197.02" textLength="302.76" lengthAdjust="spacingAndGlyphs">?%SS######@@S:..,:,,,,,..     ;S##SS%: %@%*++;;;;;;;++*?. :%SS@#*                  ?#%%%***++;;:*</text>
-<text x="75.06" y="200.98" textLength="305.88" lengthAdjust="spacingAndGlyphs">%*%SSSS##@@SS##S*,                  :;*S?*++;;;+;;+;++***?%;,                  .;+%SS%???**+++;;:%</text>
-<text x="75.06" y="204.94" textLength="305.88" lengthAdjust="spacingAndGlyphs">#?SSSSS#%#@@@S%%%S%?++::, .,:;+???%%%%*+*+++++++;+++;+*++++?%%%%??%**?******?%%%%??????****++++;::</text>
-<text x="75.06" y="208.91" textLength="305.88" lengthAdjust="spacingAndGlyphs">%?SSSSSSSSS@@@@#S%??%%%%%%%%%%%%%%%*******++++++;*+;+++++++***?%%%%%%%?????*???**?%?%??**+*++++;;;</text>
-<text x="75.06" y="212.87" textLength="309.00" lengthAdjust="spacingAndGlyphs">??#SSSSSSSSS#@@@@@###SSSSSSSSSSS%%?*?******+;+*+++++++++*++**+*+?SSSSSS%%%%%????%%%??****+;**;;+;:%</text>
-<text x="71.94" y="216.83" textLength="315.24" lengthAdjust="spacingAndGlyphs">S?%#S%%S%SSSSSS#@@@@@@@@@@@@#SS%?******+**+++++++;+++;;++++;**++++++*%%SSS%%S%%%%%%%?+**+**++++++::;#</text>
-<text x="71.94" y="220.79" textLength="315.24" lengthAdjust="spacingAndGlyphs">??SSSSSSSSSS%S%%SS######S%%**+++*++*+*++***++++++;;+*+++++;+++++++++;;+++**???????***++?++++;++;+;;;%</text>
-<text x="71.94" y="224.75" textLength="315.24" lengthAdjust="spacingAndGlyphs">?%#S%SS%%SSSS%%%??%?**?*+++++++*+**+;+**++*****++**++;++++;+;;++;+++++;+++++;+++++*+++++;++**++++;;;*</text>
-<text x="71.94" y="228.71" textLength="315.24" lengthAdjust="spacingAndGlyphs">?S#SSSS%%SS%%%?%%?%??**??%S%%??*?++++++*;++*++++++;++++++;+;+++;;;++++;+++*+;+++++++++*+++++*++++;;:;</text>
-<text x="68.82" y="232.68" textLength="318.36" lengthAdjust="spacingAndGlyphs">S?SSSSSS%%%%%%%%%%%?*?S@@@@#SS#@#@#SS%?**++++;+++*+++++++;++;;+++++++;;;++++++;+**+;+*+++++++++++++;;;</text>
-<text x="68.82" y="236.64" textLength="321.48" lengthAdjust="spacingAndGlyphs">%?SSSSS%S%%%%%SS%???#@###S?+++++++?%S#@@#SS%?***+++++++++*+***?%%%%%%??*+;;;;+++*++;+++++++*++++++*;;:#</text>
-<text x="68.82" y="240.60" textLength="321.48" lengthAdjust="spacingAndGlyphs">??SSSS%%S%%%%%%%?*%@#####%*++;;:,,. .   ,*%S###SSSSSS%SSSS###S?+;:++*S@@@%*+;;+++*;+++++;++*++++++++;:@</text>
-<text x="68.82" y="244.56" textLength="324.61" lengthAdjust="spacingAndGlyphs">%%#%%%%%%%%%%%%?*S@@@@##S%?**+;:::: ,.          ,;:*;;;.                ?@@#?+;;+++++++++++++*++++++;:@?</text>
-<text x="68.82" y="248.52" textLength="321.48" lengthAdjust="spacingAndGlyphs">?%S%S%%%%%S%SSS?%@@@@@@#S%%???++;;:.,:.,..                               :S@@@%++;+;*+++++++++++*+;+;:+</text>
-<text x="65.70" y="252.48" textLength="324.61" lengthAdjust="spacingAndGlyphs">#?%SSS%%S%%?SSS%?@@@@@@@@SSSSSS%?***+:;..........   ::,::::::,... .    ..  ;@@@@#*+++++++++++*+++++;+;:?</text>
-<text x="68.82" y="256.44" textLength="321.48" lengthAdjust="spacingAndGlyphs">%SSSS%S%%%%SS%?S@@@@@@@@SS#SSSSSSS#S#@????**?****+,;;::,,,,,,,::+*:::,,,,.,#@@@@@%+;;+++++++++++++++;;#</text>
-<text x="68.82" y="260.41" textLength="321.48" lengthAdjust="spacingAndGlyphs">%SSSS%%%?%SS%?%#@@@@@@#%***+;::,,...:++,,.                                  %@@@@@#++++++++;+++**+++;*@</text>
-<text x="68.82" y="264.37" textLength="321.48" lengthAdjust="spacingAndGlyphs">%SSSSS%%?%S%%?%@@@@@@#*:.::,........ ,,,,::;;+;;****??%????????%?******+;:   :@@@@@@++;;+++++++++;+++ S</text>
-<text x="65.70" y="268.33" textLength="327.73" lengthAdjust="spacingAndGlyphs">*+SSS%S%%?%S**??@@@@##S%%?SSSSSSSSSSSSSSSSSSS%SS%%%%%?%%?%%%%%%??%%%%%%%%%%%S%?%S#@@@@?++++*++++++++*;  *</text>
-<text x="62.58" y="272.29" textLength="333.97" lengthAdjust="spacingAndGlyphs">**+S##S%%%?%???%SSS%%%%%S%%S%%%%%%%%????%??%??????******?**?***?***?+*+*++*++**+++++*?#@%+++++++++*+*+    :</text>
-<text x="59.45" y="276.25" textLength="318.36" lengthAdjust="spacingAndGlyphs">+?%*?##S%S???%#@@###SSSSSSSS#SSSSS%SS%%%%%S?%%?%%?????%%????*??*****%*****+*****+++*++++*?++;+++++++**</text>
-<text x="53.21" y="280.21" textLength="352.70" lengthAdjust="spacingAndGlyphs">S+?S%?%S##SS%%%%S######SS#SSSSSS%%%%S%%%%%?%?%%%??*%S??%*******??****+***?++*****+***********++++++***?         #</text>
-<text x="50.09" y="284.18" textLength="321.48" lengthAdjust="spacingAndGlyphs">%+*%S#%??%@##SSS%SSS#S#S#SSSSS%%%%%%%%%%%??%%??%?*?*?**??*+*??*++?*+*+*?+++++*+*+++++**+*+++*+*+++++**+</text>
-<text x="46.97" y="288.14" textLength="321.48" lengthAdjust="spacingAndGlyphs">%;***?SS**::#@##SSSSSSSSSS%SSS%SS%%%%%%?%?%%???????*??*??+????*??++*++***+++++++*+**;+*******++++++**%:</text>
-<text x="43.85" y="292.10" textLength="337.09" lengthAdjust="spacingAndGlyphs">%:+++++?@*++. *@@##SSSSSSSSSSSS%S%%%S%?%%?%%?*????*%???*??+**?+***?**+**+**+*++++++***++*+*+++++++*??+    ..</text>
-<text x="40.73" y="296.06" textLength="340.21" lengthAdjust="spacingAndGlyphs">%:+++;;:;@S+*+,  %@#####SSSSSSSSS%%%S%??%%%?*?%%?*????*??+*???+*???****+*+**++**+*++++++***++++***?%*    ....</text>
-<text x="37.61" y="300.02" textLength="383.91" lengthAdjust="spacingAndGlyphs">+:+++;;;:,%@?;++;  .S@#####SS#SSSS%%%%%%%S?%?????*???*????*??*?*??**+***+**++***+****++++******???%*    ......            ?</text>
-<text x="34.48" y="303.98" textLength="390.15" lengthAdjust="spacingAndGlyphs">*,:*++;;;::+@@?;++;:  ,S@@##S##SSSSSSS%%SS%?%S%?%%??%???%?*%?**??*????+***?****?**?***+*+**?***?%%+    .............        %</text>
-<text x="31.36" y="307.94" textLength="396.39" lengthAdjust="spacingAndGlyphs">+:+,+*;;;;::;S@#*;++;;:  ,S@@######SS##SSS%%%%%?%%%%??%?*?%?%%?*?%?%??%??*+**+?**********?**???%%;    .......,.   .....   .   ?</text>
-<text x="28.24" y="311.91" textLength="402.64" lengthAdjust="spacingAndGlyphs">*:+++:+;;;;;;:+#@#*:;+;;;:. ,?@@@####SS#SSSS%S%%%%%?%%?%%%?%?????????***%???*?*?****???**???%%S?,    ..... .,...........  ..    ?</text>
-<text x="25.12" y="315.87" textLength="408.88" lengthAdjust="spacingAndGlyphs">?,;+++;,+;;;;;::?@##%::;;;;;:,  ;%@@@##SS###SSSSSS%%S%%?%SS??%%%%%%%????*?*%?????*?*%?????%S%?:    ....... ,,. ...............    %</text>
-<text x="22.00" y="319.83" textLength="399.52" lengthAdjust="spacingAndGlyphs">?:;+++;;:,+;;;;;:;SS%@#*::;;;;;;:.  :?#@@@######SSS%SS%S%%%%%%*?%??%%%????%???%???*???%%%S%*,     ....... ,:,...,...............</text>
-<text x="22.00" y="323.79" textLength="405.76" lengthAdjust="spacingAndGlyphs">:;++;;;;;,,+;++;:,*%;+#@#+,:;;;;;;::.   ,*%##@@######SSS%%%%%%%%%%%%%?%%%%???%%%%%SSSS%*:      ........ .::. ...,.................</text>
-<text x="25.12" y="327.75" textLength="399.52" lengthAdjust="spacingAndGlyphs">;;;;;;::;.:+++;:,+#+.:?@@%;,:;;;;;;;;:,.     ,:*?S##S###S#SSS%%S%%S%SS%%SSS####S%?;.       ......... .::, .....,,,,.............</text>
-<text x="25.12" y="331.71" textLength="399.52" lengthAdjust="spacingAndGlyphs">::;;;:::::.;*++;,*#*:,,+S@@?:,:;;;;;;;;;;::,.        :+?S#####SSSSSSSSS##S%*;,         ...........  :;,........,,,,,,.,.........</text>
-<text x="28.24" y="335.68" textLength="393.27" lengthAdjust="spacingAndGlyphs">,;;;::::::.+*+;;?#%;::,:?#@#?:.,:;;;;;;;;;;;::::,,         :%@@@@@@S?            ..............  :+:. .......,,,,,,,,,........</text>
-<text x="28.24" y="339.64" textLength="393.27" lengthAdjust="spacingAndGlyphs">;.;::::::::.+*+*%SS*;;:::+%@@#%;..:;;;;;;;;;;;:::::::,,.  +*  ?###; @@    ..................   :+;, .........,::::,:,,,,......</text>
-<text x="31.36" y="343.60" textLength="387.03" lengthAdjust="spacingAndGlyphs">: :::,::;;: ;??%%S?++;;:::+%#@@S*,.,:;;;;;;;:::::::::,, :S%?+ ;?;+#@@S ..................  .;*;. ...........,:;;;::,,,,,....</text>
-<text x="34.48" y="347.56" textLength="380.79" lengthAdjust="spacingAndGlyphs">, :::,::;;:.*%%%S%*+++;;:::+%#@@#?:.,::;;;;:::::::::,  @@SS%?+;;;;;+@. ..............   ,+*;.  .............:+?*;::::,,,,.</text>
-<text x="34.48" y="351.52" textLength="387.03" lengthAdjust="spacingAndGlyphs">#: :::,,;+;:+#S%S%?*+++;;:::,;?S@@@S*:.,:::;::::::::, S@SS%%%??????+@#  ...........   ;**:   ..........,,,..;%S*;;;;::,,,  :</text>
-<text x="37.61" y="355.48" textLength="380.79" lengthAdjust="spacingAndGlyphs">#+ ,::,,;++?S  #??**+++++;;:,,;*S@@@#%;,.,::::::::: :@@##SS%?*++;+;%@, .........  .+?*,   .........,,,,,,. %@?*++;;;::,  ;</text>
-<text x="40.73" y="359.44" textLength="374.55" lengthAdjust="spacingAndGlyphs">#% ,::,,;*%S   ???****+++;;;:,,:*S#@@@S*, .::::::: ?@@#S%%??????*?#@S  .....   :?%+.  ...........,,,,,,,  SS??**+;;:: ,+</text>
-<text x="40.73" y="363.41" textLength="374.55" lengthAdjust="spacingAndGlyphs">#@#. :::;?SS   *?????*****++;;::,:*%###@#%:  ,,::,  @@@@##S%*++;+%@@@; ..    +%%;   ...........,,,,,,,,,  SS%%?*++;: +**</text>
-<text x="43.85" y="367.37" textLength="368.30" lengthAdjust="spacingAndGlyphs">S@@+ ::;?#   @#+**????%???*+;;;:::;*%SS##@S+, ,,,,  @@#%?*??????S@@@#    :%S%:  .......,,,,,,,,,,,,,,,, .@SSS%?++,:%*+</text>
-<text x="46.97" y="371.33" textLength="362.06" lengthAdjust="spacingAndGlyphs">+S@#.,+%    @@@S%?***??%%??*+++;;;;+?%S%S###%+,,,  +@@  S???**?%;##@; *S#*.  ...,,,,,,,,,,,,,,,,,,,,.. +   SS%*:?%*;</text>
-<text x="50.09" y="375.29" textLength="355.82" lengthAdjust="spacingAndGlyphs">;+#@+;S       @     S%?????**?**++++?%%%%%SS*;::,. ?       @@@  *%SSS%;   .,,,,,,,,.,,,,,,...       .; @    S?S%*+</text>
-<text x="53.21" y="379.25" textLength="349.58" lengthAdjust="spacingAndGlyphs">;;*#@         @@@@@     #SS%%???**++***???+;;+**?#   %+@@,;+?%S%%?+:  .,.,,,,,,...          .:;+*?S   @     @%*+</text>
-<text x="56.33" y="383.21" textLength="343.33" lengthAdjust="spacingAndGlyphs">;;*@                     @    @ @#S%???****???S @SS?;+#@?:.:*@   %?*****++++*****++*?*%            %%@@   S?++</text>
-<text x="59.45" y="387.18" textLength="337.09" lengthAdjust="spacingAndGlyphs">;+%@                             @@@@@@      @ @%%?;%:@@..  ;               @@@@                  ?%    #*;+</text>
-<text x="62.58" y="391.14" textLength="330.85" lengthAdjust="spacingAndGlyphs">++S@                                        @@%SS%?%;#@;++                S  #S                @@%%S  @S*+</text>
-<text x="65.70" y="395.10" textLength="324.61" lengthAdjust="spacingAndGlyphs">;*@@                                       @S???***;S@%:,: .                                 @@@ %S  @#?</text>
-<text x="68.82" y="399.06" textLength="318.36" lengthAdjust="spacingAndGlyphs">?@@  @  @                          @     @@?%%%??, ?#%;;++;#@                               @@@ %%  @#</text>
-<text x="71.94" y="403.02" textLength="302.76" lengthAdjust="spacingAndGlyphs">@@  @@    @@@@   @@               @     @S%%%?+;,,*%S****++@                               @@@?*?</text>
-<text x="81.30" y="406.98" textLength="277.79" lengthAdjust="spacingAndGlyphs">@@             @ @@@                 @??%S%++++*%%*+++;;@                          @  @@@</text>
-<text x="81.30" y="410.94" textLength="212.24" lengthAdjust="spacingAndGlyphs">@@@                @@@@@  @@@@@@@@@@@@%%S%*+;++**??+++;,;         @@</text>
-<text x="153.09" y="414.91" textLength="143.58" lengthAdjust="spacingAndGlyphs">@         @@@@#SS%%?*?????%?*+++;.@@@@@@@  @@@</text>
-<text x="187.42" y="418.87" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@%SS%%?*++++??******;?@@@@@</text>
-<text x="184.30" y="422.83" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@@%SS%???***********?*+@</text>
-<text x="184.30" y="426.79" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@S%%%%S%???????%%%%%%?+S</text>
-<text x="181.18" y="430.75" textLength="84.27" lengthAdjust="spacingAndGlyphs">@@@@SSS%%S%*?**?????*****+*</text>
-<text x="181.18" y="434.71" textLength="84.27" lengthAdjust="spacingAndGlyphs">@@@@S#S%%%??******????????*</text>
-<text x="178.06" y="438.68" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@@@S###S%%%%?????%??????*:S</text>
-<text x="178.06" y="442.64" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@@########SS%%??**++?%%%?+*</text>
-<text x="174.94" y="446.60" textLength="93.64" lengthAdjust="spacingAndGlyphs">@@@@@#%SSSSS%%%%%??????******?</text>
-<text x="174.94" y="450.56" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@@@@@SSSSSSSS%%?****??%%**S</text>
-<text x="174.94" y="454.52" textLength="87.39" lengthAdjust="spacingAndGlyphs">@@@@@@@@#%%%%%?%??%%%??*++*@</text>
-<text x="178.06" y="458.48" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@@@@@@@#SS#SSS%?*+**+*@@</text>
-<text x="184.30" y="462.44" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@@@@@@@%*?%??%%%??#@   @</text>
-<text x="199.91" y="466.41" textLength="49.94" lengthAdjust="spacingAndGlyphs">@@@@@#SSSS%%SS@@</text>
+<text x="287.30" y="139.87" textLength="40.58" lengthAdjust="spacingAndGlyphs"># % SS%?+?S?%</text>
+<text x="215.52" y="143.83" textLength="137.33" lengthAdjust="spacingAndGlyphs">## SS+#S ?@S?**%+*++?*+*++++++*++++**+++;+%;</text>
+<text x="109.39" y="147.79" textLength="255.94" lengthAdjust="spacingAndGlyphs">?S%+%S+*S+??#?+*??SS?+?%++++*+*+??++++++*+++++*++++++**+***?*??????*?***++++;;;+##</text>
+<text x="87.55" y="151.75" textLength="280.91" lengthAdjust="spacingAndGlyphs">%+**+++++*++**++++++++*+++*+++++++*++++++++************?**?*??*?????%?*??**++;;;;;;;;;:::?</text>
+<text x="84.42" y="155.71" textLength="287.15" lengthAdjust="spacingAndGlyphs">S;+++***?*+***?*****+*+*+*******+**?**************??*+*??*????????????**+;;++++;+*+++;;;;;:;</text>
+<text x="81.30" y="159.68" textLength="293.39" lengthAdjust="spacingAndGlyphs">;;++?******??********+***+++*****++****+********??**?**???????????%%?**+;;;+++++++++++++++;;:?</text>
+<text x="78.18" y="163.64" textLength="299.64" lengthAdjust="spacingAndGlyphs">?+*?*%?**+?*******?*+****++++****************+**?*+**????????????%%?+++++++;++++++++++*+++;;;;;?</text>
+<text x="78.18" y="167.60" textLength="299.64" lengthAdjust="spacingAndGlyphs">%S##SSSS%%%%%***+*+++***+***++*****+*+**************??**???**?%??*+;++++;++++++++++;+++++++;;::#</text>
+<text x="78.18" y="171.56" textLength="299.64" lengthAdjust="spacingAndGlyphs">%?#####SSS##S%%%??**+;;+++++++*+++**?*++**+******?*?**???????%?++;;++**+;++++++++++;+*+++++;;;:+</text>
+<text x="78.18" y="175.52" textLength="299.64" lengthAdjust="spacingAndGlyphs">%%####SSSSSS%%S%%%%?***+*++;*++++*++*+***++******?*?**???%%??**++;**+++**++*+********++++++++;:?</text>
+<text x="78.18" y="179.48" textLength="296.52" lengthAdjust="spacingAndGlyphs">SSS######SSSS%%%%%%?*?%???**+++++*++++++***+**+++???*?%???**;;++*********+****?%%SSS???*?*++;::</text>
+<text x="78.18" y="183.44" textLength="299.64" lengthAdjust="spacingAndGlyphs">??S#####S#SSS%S%?%%%???*??%????*++;;+++++*+*+++***??%???*+;+*+*********+**?%?+;;;;+**S@@SS%?;::*</text>
+<text x="78.18" y="187.41" textLength="299.64" lengthAdjust="spacingAndGlyphs">S%S####SSSSSSSSS?%%%%%%%??%??*%?+?**+++;;++++++**?%*?*;+*++*?******++**??+.           @@@#%?+:;?</text>
+<text x="78.18" y="191.37" textLength="296.52" lengthAdjust="spacingAndGlyphs">#?S#############SS%%%?%%%?%?%*??*?*+?*+++++;;;+++*?;++;***+?***+?+**?%*:               @S***;::</text>
+<text x="81.30" y="195.33" textLength="293.39" lengthAdjust="spacingAndGlyphs">??S##@@@@:,;+*%?S##SSSS%?%%**????*?**?**?+++++;+;;+***%?****?+*++*++.                 ##**+;:+</text>
+<text x="81.30" y="199.29" textLength="296.52" lengthAdjust="spacingAndGlyphs">?%S#@@@@:.::,,... :;+SS#SS%*+??*???*???????????******???**++*+*%S@                    :#?*+;::S</text>
+<text x="81.30" y="203.25" textLength="296.52" lengthAdjust="spacingAndGlyphs">%?##@@@@::;;;;;;;;::,  :;+S#%?**++*%?????%?**%?*?**??*+**+*+*S@@@@@                   ;#**+;::*</text>
+<text x="81.30" y="207.21" textLength="296.52" lengthAdjust="spacingAndGlyphs">??S#@@#@+,;+;;;;;++;;;;:, #@@@@@%***?**??%?????%?????;****#@@@S #@@S                  +%+*++;:?</text>
+<text x="78.18" y="211.18" textLength="299.64" lengthAdjust="spacingAndGlyphs">S*?###@@@+,;;;;;;;++;++++;,@SS@@@@@@S;SS%?*???*%%???*??%%@@@@@@@##@@@                  @%?*++;:;</text>
+<text x="78.18" y="215.14" textLength="299.64" lengthAdjust="spacingAndGlyphs">#?%###@@@%.;;;;;;;;;:::::: #S;%@@@@@# #@@??%??%?**?*%%S@:+@@@@@@@#@@*                 *#*?*++;:?</text>
+<text x="78.18" y="219.10" textLength="302.76" lengthAdjust="spacingAndGlyphs">#*S##@@@@@;.;;;;::::::,,,,  @+:;S@@@@@@@; @@@@@#S@@@@@ %%::;S@#SS@@@                 ,S?***++;::*</text>
+<text x="78.18" y="223.06" textLength="302.76" lengthAdjust="spacingAndGlyphs">#?S####@@@@, ::;:::::,.,..  .@S+::;+S@@:,@@@@@@@@##S%%? +#*;;;*#@@S                 ,#%??*++;;;:*</text>
+<text x="78.18" y="227.02" textLength="302.76" lengthAdjust="spacingAndGlyphs">?%SS######@@S:..,:,,,,,..     ;S##SS%: %@%*++;;;;;;;++*?. :%SS@#*                  ?#%%%***++;;:*</text>
+<text x="75.06" y="230.98" textLength="305.88" lengthAdjust="spacingAndGlyphs">%*%SSSS##@@SS##S*,                  :;*S?*++;;;+;;+;++***?%;,                  .;+%SS%???**+++;;:%</text>
+<text x="75.06" y="234.94" textLength="305.88" lengthAdjust="spacingAndGlyphs">#?SSSSS#%#@@@S%%%S%?++::, .,:;+???%%%%*+*+++++++;+++;+*++++?%%%%??%**?******?%%%%??????****++++;::</text>
+<text x="75.06" y="238.91" textLength="305.88" lengthAdjust="spacingAndGlyphs">%?SSSSSSSSS@@@@#S%??%%%%%%%%%%%%%%%*******++++++;*+;+++++++***?%%%%%%%?????*???**?%?%??**+*++++;;;</text>
+<text x="75.06" y="242.87" textLength="309.00" lengthAdjust="spacingAndGlyphs">??#SSSSSSSSS#@@@@@###SSSSSSSSSSS%%?*?******+;+*+++++++++*++**+*+?SSSSSS%%%%%????%%%??****+;**;;+;:%</text>
+<text x="71.94" y="246.83" textLength="315.24" lengthAdjust="spacingAndGlyphs">S?%#S%%S%SSSSSS#@@@@@@@@@@@@#SS%?******+**+++++++;+++;;++++;**++++++*%%SSS%%S%%%%%%%?+**+**++++++::;#</text>
+<text x="71.94" y="250.79" textLength="315.24" lengthAdjust="spacingAndGlyphs">??SSSSSSSSSS%S%%SS######S%%**+++*++*+*++***++++++;;+*+++++;+++++++++;;+++**???????***++?++++;++;+;;;%</text>
+<text x="71.94" y="254.75" textLength="315.24" lengthAdjust="spacingAndGlyphs">?%#S%SS%%SSSS%%%??%?**?*+++++++*+**+;+**++*****++**++;++++;+;;++;+++++;+++++;+++++*+++++;++**++++;;;*</text>
+<text x="71.94" y="258.71" textLength="315.24" lengthAdjust="spacingAndGlyphs">?S#SSSS%%SS%%%?%%?%??**??%S%%??*?++++++*;++*++++++;++++++;+;+++;;;++++;+++*+;+++++++++*+++++*++++;;:;</text>
+<text x="68.82" y="262.68" textLength="318.36" lengthAdjust="spacingAndGlyphs">S?SSSSSS%%%%%%%%%%%?*?S@@@@#SS#@#@#SS%?**++++;+++*+++++++;++;;+++++++;;;++++++;+**+;+*+++++++++++++;;;</text>
+<text x="68.82" y="266.64" textLength="321.48" lengthAdjust="spacingAndGlyphs">%?SSSSS%S%%%%%SS%???#@###S?+++++++?%S#@@#SS%?***+++++++++*+***?%%%%%%??*+;;;;+++*++;+++++++*++++++*;;:#</text>
+<text x="68.82" y="270.60" textLength="321.48" lengthAdjust="spacingAndGlyphs">??SSSS%%S%%%%%%%?*%@#####%*++;;:,,. .   ,*%S###SSSSSS%SSSS###S?+;:++*S@@@%*+;;+++*;+++++;++*++++++++;:@</text>
+<text x="68.82" y="274.56" textLength="324.61" lengthAdjust="spacingAndGlyphs">%%#%%%%%%%%%%%%?*S@@@@##S%?**+;:::: ,.          ,;:*;;;.                ?@@#?+;;+++++++++++++*++++++;:@?</text>
+<text x="68.82" y="278.52" textLength="321.48" lengthAdjust="spacingAndGlyphs">?%S%S%%%%%S%SSS?%@@@@@@#S%%???++;;:.,:.,..                               :S@@@%++;+;*+++++++++++*+;+;:+</text>
+<text x="65.70" y="282.48" textLength="324.61" lengthAdjust="spacingAndGlyphs">#?%SSS%%S%%?SSS%?@@@@@@@@SSSSSS%?***+:;..........   ::,::::::,... .    ..  ;@@@@#*+++++++++++*+++++;+;:?</text>
+<text x="68.82" y="286.44" textLength="321.48" lengthAdjust="spacingAndGlyphs">%SSSS%S%%%%SS%?S@@@@@@@@SS#SSSSSSS#S#@????**?****+,;;::,,,,,,,::+*:::,,,,.,#@@@@@%+;;+++++++++++++++;;#</text>
+<text x="68.82" y="290.41" textLength="321.48" lengthAdjust="spacingAndGlyphs">%SSSS%%%?%SS%?%#@@@@@@#%***+;::,,...:++,,.                                  %@@@@@#++++++++;+++**+++;*@</text>
+<text x="68.82" y="294.37" textLength="321.48" lengthAdjust="spacingAndGlyphs">%SSSSS%%?%S%%?%@@@@@@#*:.::,........ ,,,,::;;+;;****??%????????%?******+;:   :@@@@@@++;;+++++++++;+++ S</text>
+<text x="65.70" y="298.33" textLength="327.73" lengthAdjust="spacingAndGlyphs">*+SSS%S%%?%S**??@@@@##S%%?SSSSSSSSSSSSSSSSSSS%SS%%%%%?%%?%%%%%%??%%%%%%%%%%%S%?%S#@@@@?++++*++++++++*;  *</text>
+<text x="62.58" y="302.29" textLength="333.97" lengthAdjust="spacingAndGlyphs">**+S##S%%%?%???%SSS%%%%%S%%S%%%%%%%%????%??%??????******?**?***?***?+*+*++*++**+++++*?#@%+++++++++*+*+    :</text>
+<text x="59.45" y="306.25" textLength="318.36" lengthAdjust="spacingAndGlyphs">+?%*?##S%S???%#@@###SSSSSSSS#SSSSS%SS%%%%%S?%%?%%?????%%????*??*****%*****+*****+++*++++*?++;+++++++**</text>
+<text x="53.21" y="310.21" textLength="352.70" lengthAdjust="spacingAndGlyphs">S+?S%?%S##SS%%%%S######SS#SSSSSS%%%%S%%%%%?%?%%%??*%S??%*******??****+***?++*****+***********++++++***?         #</text>
+<text x="50.09" y="314.18" textLength="321.48" lengthAdjust="spacingAndGlyphs">%+*%S#%??%@##SSS%SSS#S#S#SSSSS%%%%%%%%%%%??%%??%?*?*?**??*+*??*++?*+*+*?+++++*+*+++++**+*+++*+*+++++**+</text>
+<text x="46.97" y="318.14" textLength="321.48" lengthAdjust="spacingAndGlyphs">%;***?SS**::#@##SSSSSSSSSS%SSS%SS%%%%%%?%?%%???????*??*??+????*??++*++***+++++++*+**;+*******++++++**%:</text>
+<text x="43.85" y="322.10" textLength="337.09" lengthAdjust="spacingAndGlyphs">%:+++++?@*++. *@@##SSSSSSSSSSSS%S%%%S%?%%?%%?*????*%???*??+**?+***?**+**+**+*++++++***++*+*+++++++*??+    ..</text>
+<text x="40.73" y="326.06" textLength="340.21" lengthAdjust="spacingAndGlyphs">%:+++;;:;@S+*+,  %@#####SSSSSSSSS%%%S%??%%%?*?%%?*????*??+*???+*???****+*+**++**+*++++++***++++***?%*    ....</text>
+<text x="37.61" y="330.02" textLength="383.91" lengthAdjust="spacingAndGlyphs">+:+++;;;:,%@?;++;  .S@#####SS#SSSS%%%%%%%S?%?????*???*????*??*?*??**+***+**++***+****++++******???%*    ......            ?</text>
+<text x="34.48" y="333.98" textLength="390.15" lengthAdjust="spacingAndGlyphs">*,:*++;;;::+@@?;++;:  ,S@@##S##SSSSSSS%%SS%?%S%?%%??%???%?*%?**??*????+***?****?**?***+*+**?***?%%+    .............        %</text>
+<text x="31.36" y="337.94" textLength="396.39" lengthAdjust="spacingAndGlyphs">+:+,+*;;;;::;S@#*;++;;:  ,S@@######SS##SSS%%%%%?%%%%??%?*?%?%%?*?%?%??%??*+**+?**********?**???%%;    .......,.   .....   .   ?</text>
+<text x="28.24" y="341.91" textLength="402.64" lengthAdjust="spacingAndGlyphs">*:+++:+;;;;;;:+#@#*:;+;;;:. ,?@@@####SS#SSSS%S%%%%%?%%?%%%?%?????????***%???*?*?****???**???%%S?,    ..... .,...........  ..    ?</text>
+<text x="25.12" y="345.87" textLength="408.88" lengthAdjust="spacingAndGlyphs">?,;+++;,+;;;;;::?@##%::;;;;;:,  ;%@@@##SS###SSSSSS%%S%%?%SS??%%%%%%%????*?*%?????*?*%?????%S%?:    ....... ,,. ...............    %</text>
+<text x="22.00" y="349.83" textLength="399.52" lengthAdjust="spacingAndGlyphs">?:;+++;;:,+;;;;;:;SS%@#*::;;;;;;:.  :?#@@@######SSS%SS%S%%%%%%*?%??%%%????%???%???*???%%%S%*,     ....... ,:,...,...............</text>
+<text x="22.00" y="353.79" textLength="405.76" lengthAdjust="spacingAndGlyphs">:;++;;;;;,,+;++;:,*%;+#@#+,:;;;;;;::.   ,*%##@@######SSS%%%%%%%%%%%%%?%%%%???%%%%%SSSS%*:      ........ .::. ...,.................</text>
+<text x="25.12" y="357.75" textLength="399.52" lengthAdjust="spacingAndGlyphs">;;;;;;::;.:+++;:,+#+.:?@@%;,:;;;;;;;;:,.     ,:*?S##S###S#SSS%%S%%S%SS%%SSS####S%?;.       ......... .::, .....,,,,.............</text>
+<text x="25.12" y="361.71" textLength="399.52" lengthAdjust="spacingAndGlyphs">::;;;:::::.;*++;,*#*:,,+S@@?:,:;;;;;;;;;;::,.        :+?S#####SSSSSSSSS##S%*;,         ...........  :;,........,,,,,,.,.........</text>
+<text x="28.24" y="365.68" textLength="393.27" lengthAdjust="spacingAndGlyphs">,;;;::::::.+*+;;?#%;::,:?#@#?:.,:;;;;;;;;;;;::::,,         :%@@@@@@S?            ..............  :+:. .......,,,,,,,,,........</text>
+<text x="28.24" y="369.64" textLength="393.27" lengthAdjust="spacingAndGlyphs">;.;::::::::.+*+*%SS*;;:::+%@@#%;..:;;;;;;;;;;;:::::::,,.  +*  ?###; @@    ..................   :+;, .........,::::,:,,,,......</text>
+<text x="31.36" y="373.60" textLength="387.03" lengthAdjust="spacingAndGlyphs">: :::,::;;: ;??%%S?++;;:::+%#@@S*,.,:;;;;;;;:::::::::,, :S%?+ ;?;+#@@S ..................  .;*;. ...........,:;;;::,,,,,....</text>
+<text x="34.48" y="377.56" textLength="380.79" lengthAdjust="spacingAndGlyphs">, :::,::;;:.*%%%S%*+++;;:::+%#@@#?:.,::;;;;:::::::::,  @@SS%?+;;;;;+@. ..............   ,+*;.  .............:+?*;::::,,,,.</text>
+<text x="34.48" y="381.52" textLength="387.03" lengthAdjust="spacingAndGlyphs">#: :::,,;+;:+#S%S%?*+++;;:::,;?S@@@S*:.,:::;::::::::, S@SS%%%??????+@#  ...........   ;**:   ..........,,,..;%S*;;;;::,,,  :</text>
+<text x="37.61" y="385.48" textLength="380.79" lengthAdjust="spacingAndGlyphs">#+ ,::,,;++?S  #??**+++++;;:,,;*S@@@#%;,.,::::::::: :@@##SS%?*++;+;%@, .........  .+?*,   .........,,,,,,. %@?*++;;;::,  ;</text>
+<text x="40.73" y="389.44" textLength="374.55" lengthAdjust="spacingAndGlyphs">#% ,::,,;*%S   ???****+++;;;:,,:*S#@@@S*, .::::::: ?@@#S%%??????*?#@S  .....   :?%+.  ...........,,,,,,,  SS??**+;;:: ,+</text>
+<text x="40.73" y="393.41" textLength="374.55" lengthAdjust="spacingAndGlyphs">#@#. :::;?SS   *?????*****++;;::,:*%###@#%:  ,,::,  @@@@##S%*++;+%@@@; ..    +%%;   ...........,,,,,,,,,  SS%%?*++;: +**</text>
+<text x="43.85" y="397.37" textLength="368.30" lengthAdjust="spacingAndGlyphs">S@@+ ::;?#   @#+**????%???*+;;;:::;*%SS##@S+, ,,,,  @@#%?*??????S@@@#    :%S%:  .......,,,,,,,,,,,,,,,, .@SSS%?++,:%*+</text>
+<text x="46.97" y="401.33" textLength="362.06" lengthAdjust="spacingAndGlyphs">+S@#.,+%    @@@S%?***??%%??*+++;;;;+?%S%S###%+,,,  +@@  S???**?%;##@; *S#*.  ...,,,,,,,,,,,,,,,,,,,,.. +   SS%*:?%*;</text>
+<text x="50.09" y="405.29" textLength="355.82" lengthAdjust="spacingAndGlyphs">;+#@+;S       @     S%?????**?**++++?%%%%%SS*;::,. ?       @@@  *%SSS%;   .,,,,,,,,.,,,,,,...       .; @    S?S%*+</text>
+<text x="53.21" y="409.25" textLength="349.58" lengthAdjust="spacingAndGlyphs">;;*#@         @@@@@     #SS%%???**++***???+;;+**?#   %+@@,;+?%S%%?+:  .,.,,,,,,...          .:;+*?S   @     @%*+</text>
+<text x="56.33" y="413.21" textLength="343.33" lengthAdjust="spacingAndGlyphs">;;*@                     @    @ @#S%???****???S @SS?;+#@?:.:*@   %?*****++++*****++*?*%            %%@@   S?++</text>
+<text x="59.45" y="417.18" textLength="337.09" lengthAdjust="spacingAndGlyphs">;+%@                             @@@@@@      @ @%%?;%:@@..  ;               @@@@                  ?%    #*;+</text>
+<text x="62.58" y="421.14" textLength="330.85" lengthAdjust="spacingAndGlyphs">++S@                                        @@%SS%?%;#@;++                S  #S                @@%%S  @S*+</text>
+<text x="65.70" y="425.10" textLength="324.61" lengthAdjust="spacingAndGlyphs">;*@@                                       @S???***;S@%:,: .                                 @@@ %S  @#?</text>
+<text x="68.82" y="429.06" textLength="318.36" lengthAdjust="spacingAndGlyphs">?@@  @  @                          @     @@?%%%??, ?#%;;++;#@                               @@@ %%  @#</text>
+<text x="71.94" y="433.02" textLength="302.76" lengthAdjust="spacingAndGlyphs">@@  @@    @@@@   @@               @     @S%%%?+;,,*%S****++@                               @@@?*?</text>
+<text x="81.30" y="436.98" textLength="277.79" lengthAdjust="spacingAndGlyphs">@@             @ @@@                 @??%S%++++*%%*+++;;@                          @  @@@</text>
+<text x="81.30" y="440.94" textLength="212.24" lengthAdjust="spacingAndGlyphs">@@@                @@@@@  @@@@@@@@@@@@%%S%*+;++**??+++;,;         @@</text>
+<text x="153.09" y="444.91" textLength="143.58" lengthAdjust="spacingAndGlyphs">@         @@@@#SS%%?*?????%?*+++;.@@@@@@@  @@@</text>
+<text x="187.42" y="448.87" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@%SS%%?*++++??******;?@@@@@</text>
+<text x="184.30" y="452.83" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@@%SS%???***********?*+@</text>
+<text x="184.30" y="456.79" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@S%%%%S%???????%%%%%%?+S</text>
+<text x="181.18" y="460.75" textLength="84.27" lengthAdjust="spacingAndGlyphs">@@@@SSS%%S%*?**?????*****+*</text>
+<text x="181.18" y="464.71" textLength="84.27" lengthAdjust="spacingAndGlyphs">@@@@S#S%%%??******????????*</text>
+<text x="178.06" y="468.68" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@@@S###S%%%%?????%??????*:S</text>
+<text x="178.06" y="472.64" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@@########SS%%??**++?%%%?+*</text>
+<text x="174.94" y="476.60" textLength="93.64" lengthAdjust="spacingAndGlyphs">@@@@@#%SSSSS%%%%%??????******?</text>
+<text x="174.94" y="480.56" textLength="90.52" lengthAdjust="spacingAndGlyphs">@@@@@@@SSSSSSSS%%?****??%%**S</text>
+<text x="174.94" y="484.52" textLength="87.39" lengthAdjust="spacingAndGlyphs">@@@@@@@@#%%%%%?%??%%%??*++*@</text>
+<text x="178.06" y="488.48" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@@@@@@@#SS#SSS%?*+**+*@@</text>
+<text x="184.30" y="492.44" textLength="81.15" lengthAdjust="spacingAndGlyphs">@@@@@@@@@%*?%??%%%??#@   @</text>
+<text x="199.91" y="496.41" textLength="49.94" lengthAdjust="spacingAndGlyphs">@@@@@#SSSS%%SS@@</text>
 </g>
 <g font-size="16" fill="#24292f" xml:space="preserve">
 <text x="452" y="36"><tspan fill="#cf222e" font-weight="bold">venus999999@github</tspan><tspan fill="#24292f"> ─────────────────────────────────────</tspan></text>
@@ -104,18 +104,21 @@
 <text x="452" y="136"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">IDE</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .............. </tspan><tspan fill="#0a3069">VS Code, Claude Code</tspan></text>
 <text x="452" y="176"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Langages.Code</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .... </tspan><tspan fill="#0a3069">TypeScript, JavaScript, Python</tspan></text>
 <text x="452" y="196"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Langages.Web</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ..... </tspan><tspan fill="#0a3069">HTML, CSS, SQL, Go, Lua</tspan></text>
-<text x="452" y="216"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Langues</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .......... </tspan><tspan fill="#0a3069">Français</tspan></text>
-<text x="452" y="256"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Web</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ........ </tspan><tspan fill="#0a3069">Streaming, SaaS, API</tspan></text>
-<text x="452" y="276"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Jeux</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">FiveM, Roblox</tspan></text>
-<text x="452" y="296"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Bots</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">Discord, automatisation</tspan></text>
-<text x="452" y="316"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Créa</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">Blender, motion design</tspan></text>
-<text x="452" y="336"><tspan fill="#24292f">─ </tspan><tspan fill="#cf222e" font-weight="bold">Contact</tspan><tspan fill="#24292f"> ──────────────────────────────────────────────</tspan></text>
-<text x="452" y="356"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Site</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ............. </tspan><tspan fill="#0a3069">venus-dev.fr</tspan></text>
-<text x="452" y="376"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">GitHub</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ........... </tspan><tspan fill="#0a3069">github.com/venus999999</tspan></text>
-<text x="452" y="396"><tspan fill="#24292f">─ </tspan><tspan fill="#cf222e" font-weight="bold">Stats GitHub</tspan><tspan fill="#24292f"> ─────────────────────────────────────────</tspan></text>
-<text x="452" y="416"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Contributions</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .... </tspan><tspan fill="#0a3069">1 241</tspan><tspan fill="#24292f">  </tspan><tspan fill="#cf222e">Activité privée</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .... </tspan><tspan fill="#0a3069">1 231</tspan></text>
-<text x="452" y="436"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">12 derniers mois</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ... </tspan><tspan fill="#0a3069">858</tspan><tspan fill="#24292f">  </tspan><tspan fill="#cf222e">Série record</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .... </tspan><tspan fill="#0a3069">14 jours</tspan></text>
-<text x="452" y="456"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Jours actifs</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">160</tspan><tspan fill="#24292f">  </tspan><tspan fill="#cf222e">Abonnés</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ................ </tspan><tspan fill="#0a3069">2</tspan></text>
-<text x="452" y="496"><tspan fill="#cf222e">&gt; </tspan><tspan fill="#0a3069">█<animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+<text x="452" y="216"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Stack.Front</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ...... </tspan><tspan fill="#0a3069">React, Next.js, Vite, Tailwind</tspan></text>
+<text x="452" y="236"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Stack.Back</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">Node.js, Express, Socket.io</tspan></text>
+<text x="452" y="256"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Stack.Data</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">PostgreSQL, Prisma, SQLite</tspan></text>
+<text x="452" y="276"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Langues</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .......... </tspan><tspan fill="#0a3069">Français</tspan></text>
+<text x="452" y="316"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Web</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ........ </tspan><tspan fill="#0a3069">Streaming, SaaS, API</tspan></text>
+<text x="452" y="336"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Jeux</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">FiveM, Roblox</tspan></text>
+<text x="452" y="356"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Bots</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">Discord, automatisation</tspan></text>
+<text x="452" y="376"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Focus.Créa</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">Blender, motion design</tspan></text>
+<text x="452" y="396"><tspan fill="#24292f">─ </tspan><tspan fill="#cf222e" font-weight="bold">Contact</tspan><tspan fill="#24292f"> ──────────────────────────────────────────────</tspan></text>
+<text x="452" y="416"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Site</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ............. </tspan><tspan fill="#0a3069">venus-dev.fr</tspan></text>
+<text x="452" y="436"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">GitHub</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ........... </tspan><tspan fill="#0a3069">github.com/venus999999</tspan></text>
+<text x="452" y="456"><tspan fill="#24292f">─ </tspan><tspan fill="#cf222e" font-weight="bold">Stats GitHub</tspan><tspan fill="#24292f"> ─────────────────────────────────────────</tspan></text>
+<text x="452" y="476"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Contributions</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .... </tspan><tspan fill="#0a3069">1 239</tspan><tspan fill="#24292f">  </tspan><tspan fill="#cf222e">Activité privée</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .... </tspan><tspan fill="#0a3069">1 231</tspan></text>
+<text x="452" y="496"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">12 derniers mois</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ... </tspan><tspan fill="#0a3069">856</tspan><tspan fill="#24292f">  </tspan><tspan fill="#cf222e">Série record</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> .... </tspan><tspan fill="#0a3069">14 jours</tspan></text>
+<text x="452" y="516"><tspan fill="#8c959f">. </tspan><tspan fill="#cf222e">Jours actifs</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ....... </tspan><tspan fill="#0a3069">159</tspan><tspan fill="#24292f">  </tspan><tspan fill="#cf222e">Abonnés</tspan><tspan fill="#24292f">:</tspan><tspan fill="#8c959f"> ................ </tspan><tspan fill="#0a3069">2</tspan></text>
+<text x="452" y="556"><tspan fill="#cf222e">&gt; </tspan><tspan fill="#0a3069">█<animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
 </g>
 </svg>
