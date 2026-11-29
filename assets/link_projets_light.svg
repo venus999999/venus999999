@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="339.333" height="60" viewBox="0 0 339.333 60" font-family="Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace">
+<style>text,tspan{white-space:pre}.px{shape-rendering:crispEdges}</style>
+<path class="px" d="M6 0h327.333v3h3v54h-3v3h-327.333v-3h-3v-54h3z" fill="#d0d7de"/><path class="px" d="M9 3h321.333v3h3v48h-3v3h-321.333v-3h-3v-48h3z" fill="#ffffff"/><rect class="px" x="9" y="54" width="321.333" height="3" fill="#0a3069"/><path class="px" fill="#0a3069" d="M114.567 21h10v2h-10zM114.567 23h2v2h-2zM122.567 23h14v2h-14zM114.567 25h2v2h-2zM134.567 25h2v2h-2zM114.567 27h24v2h-24zM114.567 29h2v2h-2zM136.567 29h2v2h-2zM114.567 31h2v2h-2zM136.567 31h2v2h-2zM114.567 33h2v2h-2zM136.567 33h2v2h-2zM114.567 35h2v2h-2zM136.567 35h2v2h-2zM114.567 37h24v2h-24z"/><text x="150.57" y="36" font-size="18" fill="#24292f" textLength="74.2" lengthAdjust="spacingAndGlyphs">PROJETS</text>
+</svg>
