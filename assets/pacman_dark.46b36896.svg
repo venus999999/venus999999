@@ -394,6 +394,7 @@
 <rect x="970" y="182" width="14" height="14" rx="3" fill="#737a81"><animate attributeName="fill" values="#737a81;#282d34" keyTimes="0;0.85965" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></rect>
 <rect x="988" y="74" width="14" height="14" rx="3" fill="#4f555d"><animate attributeName="fill" values="#4f555d;#282d34" keyTimes="0;0.87563" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></rect>
 <rect x="988" y="92" width="14" height="14" rx="3" fill="#282d34"/>
+<rect x="988" y="110" width="14" height="14" rx="3" fill="#282d34"/>
 </g>
 <text x="52" y="34" font-size="15" fill="#c9d1d9"><tspan fill="#ff4b3e" font-weight="bold">873</tspan> contributions sur les 12 derniers mois</text>
 <g font-size="15" text-anchor="end" fill="#ff4b3e" font-weight="bold">
