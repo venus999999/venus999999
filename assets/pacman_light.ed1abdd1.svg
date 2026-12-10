@@ -396,6 +396,7 @@
 <rect x="988" y="92" width="14" height="14" rx="3" fill="#e1e3e6"/>
 <rect x="988" y="110" width="14" height="14" rx="3" fill="#e1e3e6"/>
 <rect x="988" y="128" width="14" height="14" rx="3" fill="#e1e3e6"/>
+<rect x="988" y="146" width="14" height="14" rx="3" fill="#e1e3e6"/>
 </g>
 <text x="52" y="34" font-size="15" fill="#24292f"><tspan fill="#cf222e" font-weight="bold">873</tspan> contributions sur les 12 derniers mois</text>
 <g font-size="15" text-anchor="end" fill="#cf222e" font-weight="bold">
