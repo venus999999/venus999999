@@ -393,8 +393,9 @@
 <rect x="970" y="164" width="14" height="14" rx="3" fill="#282d34"/>
 <rect x="970" y="182" width="14" height="14" rx="3" fill="#282d34"/>
 <rect x="988" y="74" width="14" height="14" rx="3" fill="#737a81"><animate attributeName="fill" values="#737a81;#282d34" keyTimes="0;0.87563" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></rect>
+<rect x="988" y="92" width="14" height="14" rx="3" fill="#282d34"/>
 </g>
-<text x="52" y="34" font-size="15" fill="#c9d1d9"><tspan fill="#ff4b3e" font-weight="bold">882</tspan> contributions sur les 12 derniers mois</text>
+<text x="52" y="34" font-size="15" fill="#c9d1d9"><tspan fill="#ff4b3e" font-weight="bold">872</tspan> contributions sur les 12 derniers mois</text>
 <g font-size="15" text-anchor="end" fill="#ff4b3e" font-weight="bold">
 <text x="1002" y="34" opacity="1">SCORE 000000<animate attributeName="opacity" values="1;0" keyTimes="0;0.0517" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
 <text x="1002" y="34" opacity="0">SCORE 000008<animate attributeName="opacity" values="0;1;0" keyTimes="0;0.0517;0.05854" calcMode="discrete" dur="30.67s" repeatCount="indefinite"/></text>
