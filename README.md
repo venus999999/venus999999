@@ -10,6 +10,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_dark.80b82293.svg">
-  <img alt="Pac-Man mange mon graphique de contributions, trois Claude le poursuivent" width="100%" src="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_light.cd128683.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_dark.cd723acf.svg">
+  <img alt="Pac-Man mange mon graphique de contributions, trois Claude le poursuivent" width="100%" src="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_light.c1aee517.svg">
 </picture>
