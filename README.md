@@ -1,7 +1,7 @@
 <a href="https://venus-dev.fr">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/card_dark.2f5f7ddf.svg">
-    <img alt="Venus — développeur full-stack" width="100%" src="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/card_light.03393b50.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/card_dark.712d6d97.svg">
+    <img alt="Venus — développeur full-stack" width="100%" src="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/card_light.da95554b.svg">
   </picture>
 </a>
 
@@ -10,6 +10,6 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_dark.b966f40c.svg">
-  <img alt="Pac-Man mange mon graphique de contributions, trois Claude le poursuivent" width="100%" src="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_light.470bb55d.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_dark.2fc7ec27.svg">
+  <img alt="Pac-Man mange mon graphique de contributions, trois Claude le poursuivent" width="100%" src="https://raw.githubusercontent.com/venus999999/venus999999/main/assets/pacman_light.5d1da151.svg">
 </picture>
